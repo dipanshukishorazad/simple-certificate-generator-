@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Certificate Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="container">
+<h2>Certificate Generator</h2>
+
+
+<input type="text" id="name" placeholder="Student Name">
+<input type="text" id="father" placeholder="Father's Name">
+<textarea id="content" placeholder="Certificate Body"></textarea>
+
+
+<label>Upload Background Image</label>
+<input type="file" id="bgUpload" accept="image/*">
+
+
+<label>Upload Signature</label>
+<input type="file" id="signUpload" accept="image/*">
+
+
+<button id="generateBtn">Generate Certificate</button>
+<button onclick="printCertificate()">Print Certificate</button>
+</div>
+
+
+<!-- CERTIFICATE PREVIEW -->
+<div class="certificate" id="certificate">
+<img id="bgImage">
+
+
+<div class="cert-content">
+<h1>CERTIFICATE</h1>
+<p id="certText"></p>
+
+
+<div class="sign">
+<img id="signImage">
+<p>Authorized Signature</p>
+</div>
+</div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

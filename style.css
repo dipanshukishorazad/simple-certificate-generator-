@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500&display=swap');
+
+
+.container h2 {
+text-align: center;
+margin-bottom: 15px;
+}
+
+
+input, textarea {
+width: 100%;
+padding: 10px;
+margin-bottom: 12px;
+border-radius: 8px;
+border: 1px solid #ccc;
+}
+
+
+label {
+font-size: 13px;
+font-weight: 500;
+}
+
+
+button {
+width: 100%;
+padding: 12px;
+margin-top: 6px;
+border: none;
+border-radius: 8px;
+background: linear-gradient(135deg, #4e54c8, #8f94fb);
+color: #fff;
+font-size: 15px;
+cursor: pointer;
+}
+
+
+button:hover {
+opacity: 0.9;
+}
+
+
+/* CERTIFICATE */
+.certificate {
+width: 1000px;
+height: 700px;
+margin: 40px auto;
+display: none;
+position: relative;
+background: white;
+box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+border-radius: 12px;
+overflow: hidden;
+}
+
+
+#bgImage {
+width: 100%;
+height: 100%;
+position: absolute;
+object-fit: cover;
+}
+
+
+.cert-content {
+position: relative;
+padding: 80px 100px;
+text-align: center;
+font-family: 'Playfair Display', serif;
+}
+
+
+.cert-content h1 {
+font-size: 46px;
+letter-spacing: 3px;
+}
+
+
+.cert-content p {
+font-size: 22px;
+line-height: 1.6;
+}
+
+
+.sign {
+position: absolute;
+bottom: 60px;
+right: 120px;
+text-align: center;
+}
+
+
+.sign img {
+width: 180px;
+}
